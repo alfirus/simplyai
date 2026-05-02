@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <!-- Background with gradient effect using solid color -->
+  <rect width="512" height="512" rx="128" fill="#1e1b4b"/>
+  
+  <!-- Chat bubble / AI interface design -->
+  <!-- Main chat bubble shape -->
+  <path 
+    d="M128 160 C128 138 146 120 168 120 L344 120 C366 120 384 138 384 160 L384 296 C384 318 366 336 344 336 L256 336 L192 392 L208 336 L168 336 C146 336 128 318 128 296 Z" 
+    fill="#6366f1"
+  />
+  
+  <!-- AI sparkle/dots inside bubble -->
+  <circle cx="200" cy="228" r="20" fill="white"/>
+  <circle cx="256" cy="228" r="20" fill="white"/>
+  <circle cx="312" cy="228" r="20" fill="white"/>
+  
+  <!-- Subtle connection lines suggesting AI network -->
+  <line x1="200" y1="268" x2="200" y2="288" stroke="#6366f1" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  <line x1="256" y1="268" x2="256" y2="288" stroke="#6366f1" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  <line x1="312" y1="268" x2="312" y2="288" stroke="#6366f1" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  
+  <!-- Small orbiting dots suggesting activity -->
+  <circle cx="400" cy="100" r="12" fill="#818cf8" opacity="0.8"/>
+  <circle cx="420" cy="140" r="8" fill="#818cf8" opacity="0.6"/>
+</svg>
